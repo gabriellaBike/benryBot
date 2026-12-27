@@ -1,0 +1,7 @@
+.env
+config.json
+state.json
+mcc/
+.venv/
+__pycache__/
+*.tmp
